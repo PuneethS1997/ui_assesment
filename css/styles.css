@@ -1,0 +1,203 @@
+body {
+  font-family: "Poppins", sans-serif;
+  background: #f2f2f2;
+}
+
+p {
+  color: grey;
+}
+
+.card_label {
+  display: inline-block;
+  width: 100px; /* adjust to match the longest label */
+}
+
+.card_data {
+  margin-left: 2.5rem;
+}
+
+.btn_txt {
+  color: grey;
+  font-weight: bold;
+}
+
+.bg_green {
+  color: #31b91a;
+  background-color: rgba(128, 236, 153, 0.6);
+}
+
+.btn-primary {
+  color: #fff;
+  background-color: #f68a1f;
+}
+
+.btn-warning {
+  background-color: #f68a1f;
+}
+
+.rd_more {
+  cursor: pointer;
+  background-color: rgba(250, 157, 157, 0.6705882353) !important;
+  border-radius: 2px;
+  font-weight: bold;
+  color: #fff;
+}
+
+/* Default: arrow pointing right */
+.btn .fa-chevron-right {
+  transition: transform 0.3s ease;
+}
+
+/* When expanded (button not collapsed), rotate down */
+.btn[aria-expanded=true] .fa-chevron-right {
+  transform: rotate(90deg);
+}
+
+.sidebar {
+  width: 250px;
+  min-height: 100vh;
+}
+.sidebar .logo {
+  font-weight: 600;
+  letter-spacing: 1px;
+}
+.sidebar .nav-link {
+  font-size: 14px;
+  padding: 8px 12px;
+  border-radius: 5px;
+}
+.sidebar .nav-link.active {
+  background: #495057;
+  border-left: 4px solid #f68a1f; /* orange bar on the left */
+}
+
+.card {
+  border-radius: 8px;
+}
+
+.nav-tabs .nav-link {
+  color: #495057;
+}
+
+.nav-tabs .nav-link.active {
+  font-weight: bold;
+  color: #000;
+  background: transparent;
+  border: none;
+  border-bottom: 4px solid #f68a1f;
+}
+
+.badge-secondary {
+  color: rgb(58, 58, 58);
+  background-color: rgba(198, 198, 198, 0.6156862745);
+}
+
+.card_input {
+  color: #f68a1f;
+}
+
+.action-buttons .action {
+  width: 70px;
+  height: 70px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: #555;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+.action-buttons .action i {
+  font-size: 18px;
+  margin-bottom: 5px;
+}
+.action-buttons .action .label {
+  font-size: 12px;
+}
+.action-buttons .action:hover {
+  background: #f8f9fa;
+  border-color: #ccc;
+}
+
+.sidebar {
+  width: 250px;
+  min-height: 100vh;
+  transition: transform 0.3s ease;
+}
+
+@media (max-width: 768px) {
+  .sidebar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    transform: translateX(-100%);
+    z-index: 1050;
+  }
+  .sidebar.active {
+    transform: translateX(0);
+  }
+}
+#overlay {
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.5);
+  z-index: 1040;
+}
+
+#overlay.show {
+  display: block;
+}
+
+/* Toggle Switch */
+.switch {
+  position: relative;
+  display: inline-block;
+  width: 46px;
+  height: 24px;
+}
+.switch input {
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+.switch .slider {
+  position: absolute;
+  cursor: pointer;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: #ccc;
+  transition: 0.4s;
+  border-radius: 24px;
+}
+.switch .slider:before {
+  position: absolute;
+  content: "";
+  height: 18px;
+  width: 18px;
+  left: 3px;
+  bottom: 3px;
+  background-color: white;
+  transition: 0.4s;
+  border-radius: 50%;
+}
+.switch input:checked + .slider {
+  background-color: #f68a1f;
+}
+.switch input:checked + .slider:before {
+  transform: translateX(22px);
+}
+
+/* Optional rounded style */
+.slider.round {
+  border-radius: 24px;
+}
+
+/*# sourceMappingURL=styles.css.map */
